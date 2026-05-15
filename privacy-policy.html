@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー | テクトレ</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #1a1a2e;
+      background: #f9fafb;
+    }
+    header {
+      background: #0077b6;
+      color: #fff;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    header h1 { font-size: 26px; font-weight: 700; margin-bottom: 8px; }
+    header p  { font-size: 14px; opacity: 0.85; }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 80px;
+    }
+    section { margin-bottom: 40px; }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0077b6;
+      border-left: 4px solid #0077b6;
+      padding-left: 12px;
+      margin-bottom: 16px;
+    }
+    p { margin-bottom: 12px; }
+    ul { padding-left: 24px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 16px;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid #d1d5db;
+      padding: 10px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #e0f2fe; font-weight: 600; }
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: #6b7280;
+      border-top: 1px solid #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>プライバシーポリシー</h1>
+  <p>テクトレ — ITパスポート試験対策アプリ</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>1. はじめに</h2>
+    <p>テクトレ（以下「本アプリ」）は、ITパスポート試験の学習を支援するモバイルアプリです。本プライバシーポリシーは、本アプリがどのような情報を収集し、どのように利用・管理するかを説明します。</p>
+    <p>本アプリをご利用になることで、本ポリシーに同意したものとみなします。</p>
+  </section>
+
+  <section>
+    <h2>2. 収集する情報</h2>
+    <table>
+      <tr>
+        <th>情報の種類</th>
+        <th>内容</th>
+        <th>取得方法</th>
+      </tr>
+      <tr>
+        <td>アカウント情報</td>
+        <td>Apple IDで連携した場合の名前・メールアドレス</td>
+        <td>Apple Sign-In（任意）</td>
+      </tr>
+      <tr>
+        <td>学習データ</td>
+        <td>解答履歴、SRSスケジュール（次回出題日）、習熟度、苦手問題、連続学習日数、試験日</td>
+        <td>アプリ内の学習操作</td>
+      </tr>
+      <tr>
+        <td>サブスクリプション情報</td>
+        <td>プランの種別・有効期限（RevenueCat経由）</td>
+        <td>アプリ内課金</td>
+      </tr>
+      <tr>
+        <td>利用状況データ</td>
+        <td>画面閲覧・操作イベント（匿名化）</td>
+        <td>PostHog（分析ツール）</td>
+      </tr>
+      <tr>
+        <td>AI機能の利用情報</td>
+        <td>週次の利用回数（IPアドレスベースで管理）</td>
+        <td>AI解説機能の利用時</td>
+      </tr>
+    </table>
+    <p>本アプリは、上記以外の個人情報（位置情報、連絡先、カメラ等）は収集しません。</p>
+  </section>
+
+  <section>
+    <h2>3. 情報の利用目的</h2>
+    <ul>
+      <li>学習機能（SRS、苦手問題、ストリーク等）の提供</li>
+      <li>デバイスをまたいだ学習データの同期</li>
+      <li>サブスクリプションの管理・提供</li>
+      <li>AI解説機能の利用回数制限の管理</li>
+      <li>アプリの品質改善・バグ修正</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. データの保管と管理</h2>
+    <p>学習データは端末内（AsyncStorage）に保存されます。ログインした場合は、安全なクラウドサーバー（Railway MySQL）にも保存し、デバイス間同期に使用します。</p>
+    <p>サーバーはSSL/TLS暗号化通信を使用しており、外部への不正提供は行いません。</p>
+  </section>
+
+  <section>
+    <h2>5. 第三者への提供</h2>
+    <p>収集した情報は、以下のサービスと連携します。いずれも個人を特定する情報を広告目的で販売することはありません。</p>
+    <ul>
+      <li><strong>Apple（Apple Sign-In）</strong> — ログイン認証に使用</li>
+      <li><strong>RevenueCat</strong> — サブスクリプション管理。<a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCatプライバシーポリシー</a></li>
+      <li><strong>PostHog</strong> — 匿名化された利用状況分析。<a href="https://posthog.com/privacy" target="_blank">PostHogプライバシーポリシー</a></li>
+    </ul>
+    <p>上記以外の第三者に個人情報を提供することはありません（法令に基づく場合を除く）。</p>
+  </section>
+
+  <section>
+    <h2>6. データの削除</h2>
+    <p>アプリ内の「設定 → 学習データをリセット」から、端末に保存されたすべての学習データを削除できます。</p>
+    <p>アカウントの完全削除・サーバーデータの削除をご希望の場合は、下記お問い合わせ先までご連絡ください。</p>
+  </section>
+
+  <section>
+    <h2>7. お子様のプライバシー</h2>
+    <p>本アプリは13歳未満のお子様を対象としていません。13歳未満の方の個人情報と判明した場合、速やかに削除します。</p>
+  </section>
+
+  <section>
+    <h2>8. プライバシーポリシーの変更</h2>
+    <p>本ポリシーは必要に応じて更新されることがあります。重要な変更がある場合はアプリ内でお知らせします。最新版は常にこのページで確認できます。</p>
+    <p>最終更新日：2026年5月15日</p>
+  </section>
+
+  <section>
+    <h2>9. お問い合わせ</h2>
+    <p>プライバシーに関するご質問・データ削除のご依頼は、下記までお問い合わせください。</p>
+    <p>メール：<a href="mailto:tuyo721211@gmail.com">tuyo721211@gmail.com</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 テクトレ. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
